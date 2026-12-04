@@ -1,6 +1,23 @@
-
+# OS
 .DS_Store
 
+# Signing keys
 private_key.pepk
-
 TutoryKey
+*.jks
+*.keystore
+
+# Android / Gradle
+.gradle/
+build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+Application/app/release/
+
+# IDE
+.idea/
+*.iml
