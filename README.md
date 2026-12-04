@@ -57,4 +57,4 @@ Android Studio y correrla en un emulador o dispositivo.
 
 ## Licencia
 
-[MIT](LICENSE)
+Este repositorio no tiene licencia: el código es de todo el equipo y no se eligió una.
