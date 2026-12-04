@@ -47,7 +47,7 @@ Android Studio y correrla en un emulador o dispositivo.
     `Classes/` modelos, `CachedData/` caché local)
   - `app/src/main/res/`: layouts, strings y recursos gráficos
 - `Documentacion/`: diagrama del flujo de login y registro
-- `UStudy-master.zip`: proyecto de ejemplo que el grupo usó como punto de partida
+- `UStudy-master.zip`: proyecto Android de ejemplo (UStudy) que se agregó al repositorio como referencia
 
 ## Documentos del equipo
 
